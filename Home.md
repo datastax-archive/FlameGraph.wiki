@@ -1,1 +1,1 @@
-Welcome to the FlameGraph wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the FlameGraph wiki!
